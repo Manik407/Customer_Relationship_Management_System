@@ -1,0 +1,42 @@
+# ==========================
+# Node modules
+# ==========================
+node_modules/
+**/node_modules/
+
+# ==========================
+# Build outputs
+# ==========================
+# Next.js build folder
+.next/
+dist/
+out/
+build/
+
+# ==========================
+# Environment files
+# ==========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ==========================
+# Logs
+# ==========================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================
+# OS generated files
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Misc
+# ==========================
+*.swp
