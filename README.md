@@ -63,8 +63,7 @@ CLIENT_ORIGIN=http://localhost:3000
 
 EMAIL_USER=yourgmail@gmail.com
 EMAIL_PASS=your_generated_app_password
-Run backend:
-npm start
+
 
 3. Frontend setup
 cd ../frontend
@@ -75,7 +74,7 @@ Create .env.local inside frontend/:
 NEXT_PUBLIC_API_URL=http://localhost:5000/api
 
 
-Run backendtend:
+Run backend:
 cd backend
 npm run dev
 
