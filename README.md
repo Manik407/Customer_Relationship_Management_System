@@ -47,7 +47,7 @@ The app supports authentication (JWT + refresh tokens with cookies), role-based 
 
 ```bash
 1. Clone the projct repo.
-cd crm-app
+cd crm
 2. Backend setup
 cd backend
 npm install

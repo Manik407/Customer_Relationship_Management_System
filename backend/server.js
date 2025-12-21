@@ -1,4 +1,4 @@
-// backend/src/server.js
+// backend/server.js
 require('dotenv').config();
 const express = require('express');
 const cookieParser = require('cookie-parser');
